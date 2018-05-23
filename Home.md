@@ -30,7 +30,7 @@ The following tools will be used for the project
 * Canvas for rendering
 * Webpack to bundle js files
 
-##Implementation Timeline
+## Implementation Timeline
 Day 1: Setup webpack and canvas so that the rockets are rendering. Have the initial rocket to move forward.
 
 Day 2: Allow the user to be able to create the maze. Maze should be flexible enough for the rockets to go through. Have to allow users the flexibility to create barriers. 
